@@ -1,5 +1,5 @@
 #Index
-- [Types of swipe | https://github.com/Rckdrigo/Stylo-Gestures/wiki/Swipe-Gesture#Types]
+- [Types of swipe] (https://github.com/Rckdrigo/Stylo-Gestures/wiki/Swipe-Gesture#Types)
 - Using the prefabs
 - Modifying the parameters of detection
 
