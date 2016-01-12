@@ -1,5 +1,5 @@
 #Index
-- [Types of swipe] (#Types of swipe)
+- [Types of swipe] (#types-of-swipe)
 - Using the prefabs
 - Modifying the parameters of detection
 
@@ -11,7 +11,7 @@ In Stylo Gestures you have several types swipe interpretations:
 + Raw
 + Normalized
 + Radian Angle
-+ [Degree Angle](##Degree Angle)
++ [Degree Angle](##degree-angle)
 
 
 ***
