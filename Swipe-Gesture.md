@@ -1,5 +1,5 @@
 #Index
-- [Types of swipe] (#Types)
+- [Types of swipe] (#Types of swipe)
 - Using the prefabs
 - Modifying the parameters of detection
 
