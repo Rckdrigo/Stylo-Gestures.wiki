@@ -32,7 +32,7 @@ In Stylo Gestures you have several types swipe interpretations:
 
 In the editor, looking at the inspector you can select from a list of swipe info type. You can only work with one type of swipe per instance of the script.
 
-![Image](http://imgur.com/2HYk0Wu)
+![](http://imgur.com/2HYk0Wu)
 
 ###Simple
 
