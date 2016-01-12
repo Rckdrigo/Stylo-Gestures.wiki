@@ -7,16 +7,16 @@
 
 In Stylo Gestures you have several types swipe interpretations:
 
-+ Simple
-+ Raw
-+ Normalized
-+ Radian Angle
++ [Simple](#simple)
++ [Raw](#raw)
++ [Normalized](#normalized)
++ [Radian Angle](#radian-angle)
 + [Degree Angle](##degree-angle)
 
 
 ***
 
-##Simple
+###Simple
 
 The simple mode gives us the detected swipe as one of these four options:
 
@@ -27,16 +27,16 @@ The simple mode gives us the detected swipe as one of these four options:
 
 ***
 
-##Raw
+###Raw
 
 ***
 
-##Normalized
+###Normalized
 
 ***
 
-##Radian Angle
+###Radian Angle
 
 ***
 
-##Degree Angle
+###Degree Angle
