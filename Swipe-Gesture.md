@@ -4,7 +4,7 @@
 - Using the prefabs
 - Modifying the parameters of detection
 
-#[Types of swipe]
+#Types of swipe
 
 In Stylo Gestures you have several types swipe interpretations:
 
