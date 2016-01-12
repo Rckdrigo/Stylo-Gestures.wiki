@@ -19,7 +19,6 @@ using StyloGestures;
 ```c#
 public class YourClassName : SwipeGesture{}
 ```
-
  
 #Types of swipe
 
@@ -32,6 +31,8 @@ In Stylo Gestures you have several types swipe interpretations:
 + [Degree Angle](##degree-angle)
 
 In the editor, looking at the inspector you can select from a list of swipe info type. You can only work with one type of swipe per instance of the script.
+
+![Image](http://imgur.com/2HYk0Wu)
 
 ###Simple
 
