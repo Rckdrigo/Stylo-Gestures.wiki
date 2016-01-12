@@ -11,7 +11,7 @@ In Stylo Gestures you have several types swipe interpretations:
 + Raw
 + Normalized
 + Radian Angle
-+ Degree Angle
++ [Degree Angle](##Degree Angle)
 
 
 ***
