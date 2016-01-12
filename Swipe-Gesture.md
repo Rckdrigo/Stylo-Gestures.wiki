@@ -38,11 +38,18 @@ In the editor, looking at the inspector you can select from a list of swipe info
 
 The simple mode gives us the detected swipe as one of these four options:
 
-* Up
-* Down
-* Left
-* Right
+* `SwipeDirection.Up`
+* `SwipeDirection.Down`
+* `SwipeDirection.Left`
+* `SwipeDirection.Right`
 
+In order to use `OnSwipeDetectedSimple` method you should override de method of the parent class.
+```c#
+	public override void OnSwipeDetectedSimple (SwipeDirection direction)
+	{
+		Debug.Log("Simple direction " + direction);
+	}
+```
 ***
 
 ###Raw
