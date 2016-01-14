@@ -74,7 +74,7 @@ In order to use `OnSwipeDetectedNormalized` method you should override de method
 ###Radian Angle
 The radian angle mode gives us the angle of the swipe between the values of [-π,π]. Angles bellow the 0 radians value will be negative. Remember that 2π represents a complete round of the circumference.
 
-In order to use `OnSwipeDetectedRadianAngle` method you should override de method of the parent class.
+In order to use `OnSwipeDetectedRadian` method you should override de method of the parent class.
 ```c#
 	public override void OnSwipeDetectedRadian (float angle)
 	{
@@ -85,7 +85,7 @@ In order to use `OnSwipeDetectedRadianAngle` method you should override de metho
 
 The radian angle mode gives us the angle of the swipe between the values of [-180º,180º]. Angles bellow the 0 degrees value will be negative.
 
-In order to use `OnSwipeDetectedDegreeAngle` method you should override de method of the parent class.
+In order to use `OnSwipeDetectedDegree` method you should override de method of the parent class.
 ```c#
 	public override void OnSwipeDetectedDegree (float angle)
 	{
