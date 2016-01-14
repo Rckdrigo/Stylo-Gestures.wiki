@@ -29,10 +29,10 @@ public class YourClassName : SwipeGesture{}
 In Stylo Gestures you have several types swipe interpretations:
 
 + [Simple](#simple)
-+ [Raw](#raw-vector)
-+ [Normalized](#normalized-vector)
++ [Raw Vector](#raw-vector)
++ [Normalized Vector](#normalized-vector)
 + [Radian Angle](#radian-angle)
-+ [Degree Angle](##degree-angle)
++ [Degree Angle](#degree-angle)
 
 In the editor, looking at the inspector you can select from a list of swipe info type. You can only work with one type of swipe per instance of the script.
 
