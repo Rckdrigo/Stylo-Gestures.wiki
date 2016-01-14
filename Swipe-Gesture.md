@@ -12,18 +12,18 @@ The swipe gesture will be detected when the first finger that touched the screen
 
 There are two previous requeriments to start using the swipe gesture detection system:
 
-1. Import the namespace `StyloGesture`.
++ Import the namespace `StyloGesture`.
 
 ``` c#
 using StyloGestures;
 ```
 
-2. You must inherit from `SwipeGesture` Don't worry if you need `MonoBehaviour`, `SwipeGesture` already inherits from it.
++ You must inherit from `SwipeGesture` Don't worry if you need `MonoBehaviour`, `SwipeGesture` already inherits from it.
 
 ```c#
 public class YourClassName : SwipeGesture{}
 ```
- 
+
 #Types of swipe
 
 In Stylo Gestures you have several types swipe interpretations:
