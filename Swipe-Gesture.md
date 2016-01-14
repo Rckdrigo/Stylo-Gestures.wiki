@@ -51,8 +51,8 @@ In order to use `OnSwipeDetectedSimple` method you should override de method of 
 		Debug.Log("Simple direction " + direction);
 	}
 ```
-###Raw
-The raw mode gives us the vector of 2 dimensions that is created by the difference both in x and y of the first and last positions of the swipe. 
+###Raw Vector
+The raw vector mode gives us the vector of 2 dimensions that is created by the difference both in x and y of the first and last positions of the swipe. 
 
 In order to use `OnSwipeDetectedRaw` method you should override de method of the parent class.
 ```c#
@@ -61,8 +61,8 @@ In order to use `OnSwipeDetectedRaw` method you should override de method of the
 		Debug.Log("Raw direction " + direction);	
 	}	
 ```
-###Normalized
-The normalized mode gives us the vector of 2 dimensions resulting from the normalizing of the raw direction vector. This means the magnitude will always be 1.
+###Normalized vector
+The normalized vector mode gives us the vector of 2 dimensions resulting from the normalizing of the raw direction vector. This means the magnitude will always be 1.
 
 In order to use `OnSwipeDetectedNormalized` method you should override de method of the parent class.
 ```c#
