@@ -1,7 +1,7 @@
 #Index
 - [Introduction](#introduction)
-- [Types of swipe] (#types-of-swipe)
-- Using the prefabs
+- [Types of swipe](#types-of-swipe)
+- [Using the prefabs](#using-the-prefabs)
 - Modifying the parameters of detection
 
 #Introduction
@@ -29,8 +29,8 @@ public class YourClassName : SwipeGesture{}
 In Stylo Gestures you have several types swipe interpretations:
 
 + [Simple](#simple)
-+ [Raw](#raw)
-+ [Normalized](#normalized)
++ [Raw](#raw-vector)
++ [Normalized](#normalized-vector)
 + [Radian Angle](#radian-angle)
 + [Degree Angle](##degree-angle)
 
@@ -92,3 +92,5 @@ In order to use `OnSwipeDetectedDegreeAngle` method you should override de metho
 		Debug.Log("Degree Angle : " + angle);
 	}	
 ```
+
+#Using the prefabs
