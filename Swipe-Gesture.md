@@ -34,9 +34,9 @@ In Stylo Gestures you have several types swipe interpretations:
 + [Radian Angle](#radian-angle)
 + [Degree Angle](#degree-angle)
 
-In the editor, looking at the inspector you can select from a list of swipe info type. You can only work with one type of swipe per instance of the script.
+> In the editor, looking at the inspector you can select from a list of swipe info type. You can only work with one type of swipe per instance of the script.
 
-![](http://i.imgur.com/I5ySGJx.png)
+![](http://i.imgur.com/MvPeSUV.png)
 
 ###Simple
 The simple mode gives us the detected swipe as one of these four options:
