@@ -10,7 +10,7 @@ The long press gesture will be detected when a single finger touches the screen 
 
 There are two previous steps to start using the swipe gesture detection system:
 
-+ Import the namespace `StyloGesture`.
++ Import the namespace `StyloGestures`.
 
 ``` c#
 using StyloGestures;
