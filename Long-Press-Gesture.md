@@ -4,7 +4,9 @@
 - [Parameters](#parameters)
 
 #Introduction
-The tap gesture will be detected when a single finger touches the screen. It works with a time gap, which defines the maximum time the finger can stay in the screen. 
+The long press gesture will be detected when a single finger touches the screen for a minimum time without moving.
+
+*You are able to move the finger without releasing the finger, but this will reset the gesture detection in the new position*
 
 There are two previous steps to start using the swipe gesture detection system:
 
@@ -14,22 +16,22 @@ There are two previous steps to start using the swipe gesture detection system:
 using StyloGestures;
 ```
 
-+ You must inherit from `SwipeGesture` Don't worry if you need `MonoBehaviour`, `TapGesture` already inherits from it.
++ You must inherit from `LongPressGesture` Don't worry if you need `MonoBehaviour`, `LongPressGesture` already inherits from it.
 
 ```c#
-public class YourClassName : TapGesture{}
+public class YourClassName : LongPressGesture{}
 ```
 
 #Long Press
-In order to use `OnSingleTapDetected` method you should override de method of the parent class. 
+In order to use `OnLongPressDetected` method you should override de method of the parent class. 
 
 ```c#
-		public override void OnSingleTapDetected ()
-		{ 
-			Debug.Log("Simple tap!");
+		public override void OnLongPressDetected (Vector2 screenPosition)
+		{
+			Debug.Log("Actual touch position: " + screenPosition);
 		}
 ```
 
 #Parameters
 You can handle 1 parameter:
-+ `timeGap`: it defines the maximum time the finger can stay in the screen. 
++ `minimumTime`: it defines the minimum time the finger may stay in the screen. 
