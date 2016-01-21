@@ -8,7 +8,7 @@ The swipe gesture will be detected when the first finger that touched the screen
 
 **This swipe detection can handle continuous swipes without releasing the touch.*
 
-There are two previous requeriments to start using the swipe gesture detection system:
+There are two previous steps to start using the swipe gesture detection system:
 
 + Import the namespace `StyloGesture`.
 
