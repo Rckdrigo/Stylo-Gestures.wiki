@@ -4,7 +4,7 @@
 - [Parameters](#parameters)
 
 #Introduction
-The tap gesture will be detected when a single finger touches the screen. It works with a time gap, which defines the time between taps. If you tap before this time is over, the second tap will override the first one. 
+The double tap gesture will be detected when a single finger touches the screen twice. It works with a time gap, which defines the maximum time the user have to tap twice the screen.
 
 There are two previous steps to start using the swipe gesture detection system:
 
