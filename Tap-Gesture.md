@@ -14,7 +14,7 @@ There are two previous steps to start using the swipe gesture detection system:
 using StyloGestures;
 ```
 
-+ You must inherit from `SwipeGesture` Don't worry if you need `MonoBehaviour`, `TapGesture` already inherits from it.
++ You must inherit from `TapGesture` Don't worry if you need `MonoBehaviour`, `TapGesture` already inherits from it.
 
 ```c#
 public class YourClassName : TapGesture{}
