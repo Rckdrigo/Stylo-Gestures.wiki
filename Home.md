@@ -3,10 +3,10 @@
 This unity plugin was developed to have an easy and transparent experience when using the most common gestures:
 
 + [Swipe](https://github.com/Rckdrigo/Stylo-Gestures/wiki/Swipe-Gesture)
-+ Tap
-+ Double Tap
-+ Drag
-+ Long Press
++ [Tap](https://github.com/Rckdrigo/Stylo-Gestures/wiki/Tap-Gesture)
++ [Double Tap](https://github.com/Rckdrigo/Stylo-Gestures/wiki/Tap-Gesture)
++ [Drag](https://github.com/Rckdrigo/Stylo-Gestures/wiki/Drag-Gesture)
++ [Long Press](https://github.com/Rckdrigo/Stylo-Gestures/wiki/LongPress-Gesture)
 
 
 Current version: 1.0.1A
