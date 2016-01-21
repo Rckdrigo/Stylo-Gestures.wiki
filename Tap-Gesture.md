@@ -21,3 +21,10 @@ public class YourClassName : TapGesture{}
 ```
 
 #Simple Tap
+In order to use `OnSingleTapDetected` method you should override de method of the parent class.
+```c#
+		public override void OnSingleTapDetected ()
+		{ 
+			Debug.Log("Simple tap!");
+		}
+```
