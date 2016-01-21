@@ -1,5 +1,6 @@
 #Index
 - [Introduction](#introduction)
+- [Simple Tap](#simple-tap)
 - [Parameters](#parameters)
 
 #Introduction
@@ -18,3 +19,5 @@ using StyloGestures;
 ```c#
 public class YourClassName : TapGesture{}
 ```
+
+#Simple Tap
