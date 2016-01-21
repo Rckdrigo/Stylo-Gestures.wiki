@@ -33,3 +33,6 @@ In order to use `OnSingleTapDetected` method you should override de method of th
 #Parameters
 You can handle 1 parameter:
 + `timeGap`: it defines the maximum time the finger can stay in the screen. 
+
+
+*The parameter appears in the unity editor, in the script you are implementing the gesture.
