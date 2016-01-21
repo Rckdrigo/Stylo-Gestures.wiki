@@ -33,3 +33,5 @@ In order to use `OnDoubleTapDetected` method you should override de method of th
 #Parameters
 You can handle 1 parameter:
 + `timeGap`: it defines the maximum time you have to do 2 taps to consider it as a double tap.
+
+The parameter appears in the unity editor, in the script you are implementing the gesture.
