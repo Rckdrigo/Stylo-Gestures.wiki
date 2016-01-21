@@ -4,7 +4,7 @@
 - [Parameters](#parameters)
 
 #Introduction
-The long press gesture will be detected when a single finger touches the screen for a minimum time without moving.
+The long press gesture will be detected when a single finger touches the screen for a minimum time without moving. This will return the user the finger position in screen coordinates.
 
 *You are able to move the finger without releasing the finger, but this will reset the gesture detection in the new position*
 
