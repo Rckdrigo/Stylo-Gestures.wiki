@@ -7,7 +7,7 @@ Here are some mad skills you can use to improve your experience with Stylo Gestu
 			base.FixedUpdate ();
 		}
 ```
-Remember doing this. If you don't call the base method, the gesture detection may not work.
+*Remember doing this. If you don't call the base method, the gesture detection may not work.*
 + Use one gesture detection per script. Keep it simple. 
 + The code is open. You are available to extend and to improve it. If you do it, please share it with me.
   
