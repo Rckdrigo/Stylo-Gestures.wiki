@@ -16,10 +16,11 @@ Also here are some [hints](https://github.com/Rckdrigo/Stylo-Gestures/wiki/hints
 
 Developed by  
 
-[```                                 
+```                                 
  _____     _     _     _         
 | __  |___| |_ _| |___|_|___ ___ 
 |    -|  _| '_| . |  _| | . | . |
 |__|__|___|_,_|___|_| |_|_  |___|
                         |___|    
-```](https://mx.linkedin.com/in/rckdrigo)
+```
+[Rodrigo Medina](https://mx.linkedin.com/in/rckdrigo)
