@@ -6,7 +6,7 @@
 #Introduction
 The swipe gesture will be detected when the first finger that touched the screen moves a minimum distance in a defined maximum time without separating from the touch screen. 
 
-**This swipe detection can handle continuous swipes without releasing the touch.*
+*This swipe detection can handle continuous swipes without releasing the touch.*
 
 There are two previous steps to start using the swipe gesture detection system:
 
@@ -91,3 +91,5 @@ In order to use `OnSwipeDegreeDetected` method you should override de method of 
 You can handle 2 different parameters: 
 + `timePrecision` : after this time the system will check if the gesture travelled the minimum length.
 + `lengthPrecision` : the minimum length the finger must travel in the screen.
+
+*The parameter appears in the unity editor, in the script you are implementing the gesture.*
