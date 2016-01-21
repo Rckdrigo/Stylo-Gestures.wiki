@@ -89,5 +89,5 @@ In order to use `OnSwipeDegreeDetected` method you should override de method of 
 
 #Parameters
 You can handle 2 different parameters: 
-+ timePrecision : after this time the system will check if the gesture travelled the minimum length.
-+ lenghtPrecision : the minimum length the finger must travel in the screen.
++ `timePrecision` : after this time the system will check if the gesture travelled the minimum length.
++ `lenghtPrecision` : the minimum length the finger must travel in the screen.
