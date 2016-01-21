@@ -4,7 +4,6 @@
 - [Parameters](#parameters)
 
 #Introduction
-
 The swipe gesture will be detected when the first finger that touched the screen moves a minimum distance in a defined maximum time without separating from the touch screen. 
 
 **This swipe detection can handle continuous swipes without releasing the touch.*
@@ -24,8 +23,7 @@ public class YourClassName : SwipeGesture{}
 ```
 
 #Types of swipe
-
-In Stylo-Gestures you have several types swipe interpretations:
+With Stylo Gestures you have several types swipe interpretations:
 
 + [Simple](#simple)
 + [Raw Vector](#raw-vector)
@@ -79,7 +77,6 @@ In order to use `OnSwipeRadianDetected` method you should override de method of 
 	}	
 ```
 ##Degree Angle
-
 The radian angle mode gives us the angle of the swipe between the values of [-180º,180º]. Angles bellow the 0 degrees value will be negative.
 
 In order to use `OnSwipeDegreeDetected` method you should override de method of the parent class.
@@ -91,3 +88,6 @@ In order to use `OnSwipeDegreeDetected` method you should override de method of 
 ```
 
 #Parameters
+You can handle 2 different parameters: 
++ timePrecision : after this time the system will check if the gesture travelled the minimum length.
++ lenghtPrecision : the minimum length the finger must travel in the screen.
