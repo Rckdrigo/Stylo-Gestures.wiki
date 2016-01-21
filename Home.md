@@ -5,4 +5,5 @@ This unity plugin was developed to have an easy and transparent experience when 
 + [Swipe](https://github.com/Rckdrigo/Stylo-Gestures/wiki/Swipe-Gesture)
 + Tap
 + Double Tap
-+ Pinch
++ Drag
++ Long Press
