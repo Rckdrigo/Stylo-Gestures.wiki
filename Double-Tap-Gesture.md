@@ -24,10 +24,10 @@ public class YourClassName : DoubleTapGesture{}
 In order to use `OnDoubleTapDetected` method you should override de method of the parent class. 
 
 ```c#
-		public override void OnDoubleTapDetected ()
-		{ 
-			Debug.Log("Double tap!");
-		}
+	public override void OnDoubleTapDetected ()
+	{ 
+		Debug.Log("Double tap!");
+	}
 ```
 
 #Parameters
