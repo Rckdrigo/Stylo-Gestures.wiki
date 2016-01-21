@@ -9,4 +9,6 @@ This unity plugin was developed to have an easy and transparent experience when 
 + [Long Press](https://github.com/Rckdrigo/Stylo-Gestures/wiki/Long-Press-Gesture)
 
 
-Current version: 1.0.1A
+Also here are some [hints](https://github.com/Rckdrigo/Stylo-Gestures/wiki/hints).
+
+**Current version: 1.0.1A**
