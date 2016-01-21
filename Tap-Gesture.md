@@ -32,4 +32,4 @@ In order to use `OnSingleTapDetected` method you should override de method of th
 
 #Parameters
 You can handle 1 parameter:
-+ `timeGap`: it defines the time between a tap and the next one.
++ `timeGap`: it defines the maximum time the finger can stay in the screen. 
