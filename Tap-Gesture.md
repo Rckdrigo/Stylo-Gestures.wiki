@@ -35,4 +35,4 @@ You can handle 1 parameter:
 + `timeGap`: it defines the maximum time the finger can stay in the screen. 
 
 
-**The parameter appears in the unity editor, in the script you are implementing the gesture.**
+*The parameter appears in the unity editor, in the script you are implementing the gesture.*
