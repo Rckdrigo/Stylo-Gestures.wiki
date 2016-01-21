@@ -23,4 +23,3 @@ Developed by
 |__|__|___|_,_|___|_| |_|_  |___|
                         |___|    
 ```
-[Rodrigo Medina](https://mx.linkedin.com/in/rckdrigo)
