@@ -1,6 +1,6 @@
 #Index
 - [Introduction](#introduction)
-- [Types of swipe](#types-of-swipe)
+- [Types of swipe](#swipe)
 - [Parameters](#parameters)
 
 #Introduction
@@ -22,7 +22,7 @@ using StyloGestures;
 public class YourClassName : SwipeGesture{}
 ```
 
-#Types of swipe
+#Swipe
 With Stylo Gestures you have several types swipe interpretations:
 
 + [Simple](#simple)
