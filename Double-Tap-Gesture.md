@@ -1,6 +1,6 @@
 #Index
 - [Introduction](#introduction)
-- [Double Tap](#simple-tap)
+- [Double Tap](#double-tap)
 - [Parameters](#parameters)
 
 #Introduction
@@ -20,7 +20,7 @@ using StyloGestures;
 public class YourClassName : DoubleTapGesture{}
 ```
 
-#Simple Tap
+#Double Tap
 In order to use `OnDoubleTapDetected` method you should override de method of the parent class. 
 
 ```c#
