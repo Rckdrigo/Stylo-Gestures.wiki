@@ -92,4 +92,4 @@ You can handle 2 different parameters:
 + `timePrecision` : after this time the system will check if the gesture travelled the minimum length.
 + `lengthPrecision` : the minimum length the finger must travel in the screen.
 
-*The parameter appears in the unity editor, in the script you are implementing the gesture.*
+*The parameters appear in the unity editor, in the script you are implementing the gesture.*
