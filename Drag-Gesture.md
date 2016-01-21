@@ -27,6 +27,6 @@ In order to use `OnDragDetected` method you should override de method of the par
 ```c#
 	public override void OnDragDetected (Vector2 screenPosition, Vector2 direction)
 	{
-		Debug.Log("Actual touch position : " + screenPosition + " direction: " + direction);
+		Debug.Log("Position: " + screenPosition + " direction: " + direction);
 	}
 ```
