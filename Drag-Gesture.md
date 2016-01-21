@@ -3,9 +3,7 @@
 - [Drag](#drag)
 
 #Introduction
-The long press gesture will be detected when a single finger touches the screen for a minimum time without moving.
-
-*You are able to move the finger without releasing the finger, but this will reset the gesture detection in the new position*
+The drag gesture will be detected when a single finger touches the screen without releasing it. This will return the user the finger position in screen coordinates and the last movement direction.
 
 There are two previous steps to start using the swipe gesture detection system:
 
