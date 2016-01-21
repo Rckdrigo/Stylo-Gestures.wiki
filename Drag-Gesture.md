@@ -25,9 +25,8 @@ public class YourClassName : DragGesture{}
 In order to use `OnDragDetected` method you should override de method of the parent class. 
 
 ```c#
-		public override void OnDragDetected (Vector2 screenPosition, Vector2 direction)
-		{
-			Debug.Log("Actual touch position : " + screenPosition + 
-                                  " direction: " + direction);
-		}
+	public override void OnDragDetected (Vector2 screenPosition, Vector2 direction)
+	{
+		Debug.Log("Actual touch position : " + screenPosition + " direction: " + direction);
+	}
 ```
