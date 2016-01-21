@@ -1,8 +1,6 @@
 #Index
 - [Introduction](#introduction)
 - [Types of swipe](#types-of-swipe)
-- [Using the prefabs](#using-the-prefabs)
-- Modifying the parameters of detection
 
 #Introduction
 
@@ -26,7 +24,7 @@ public class YourClassName : SwipeGesture{}
 
 #Types of swipe
 
-In Stylo Gestures you have several types swipe interpretations:
+In Stylo-Gestures you have several types swipe interpretations:
 
 + [Simple](#simple)
 + [Raw Vector](#raw-vector)
@@ -46,9 +44,9 @@ The simple mode gives us the detected swipe as one of these four options:
 * `SwipeDirection.Left`
 * `SwipeDirection.Right`
 
-In order to use `OnSwipeDetectedSimple` method you should override de method of the parent class.
+In order to use `OnSwipeSimpleDetected` method you should override de method of the parent class.
 ```c#
-	public override void OnSwipeDetectedSimple (SwipeDirection direction)
+	public override void OnSwipeSimpleDetected (SwipeDirection direction)
 	{
 		Debug.Log("Simple direction " + direction);
 	}
@@ -56,9 +54,9 @@ In order to use `OnSwipeDetectedSimple` method you should override de method of 
 ###Raw Vector
 The raw vector mode gives us the vector of 2 dimensions that is created by the difference both in x and y of the first and last positions of the swipe. 
 
-In order to use `OnSwipeDetectedRaw` method you should override de method of the parent class.
+In order to use `OnSwipeRawDetected` method you should override de method of the parent class.
 ```c#
-	public override void OnSwipeDetectedRaw (Vector2 direction)
+	public override void OnSwipeRawDetected (Vector2 direction)
 	{
 		Debug.Log("Raw direction " + direction);	
 	}	
@@ -66,9 +64,9 @@ In order to use `OnSwipeDetectedRaw` method you should override de method of the
 ###Normalized vector
 The normalized vector mode gives us the vector of 2 dimensions resulting from the normalizing of the raw direction vector. This means the magnitude will always be 1.
 
-In order to use `OnSwipeDetectedNormalized` method you should override de method of the parent class.
+In order to use `OnSwipeNormalizedDetected` method you should override de method of the parent class.
 ```c#
-	public override void OnSwipeDetectedNormalized (Vector2 direction)
+	public override void OnSwipeNormalizedDetected (Vector2 direction)
 	{
 		Debug.Log("Normalized direction " + direction);	
 	}	
@@ -76,9 +74,9 @@ In order to use `OnSwipeDetectedNormalized` method you should override de method
 ###Radian Angle
 The radian angle mode gives us the angle of the swipe between the values of [-π,π]. Angles bellow the 0 radians value will be negative. Remember that 2π represents a complete round of the circumference.
 
-In order to use `OnSwipeDetectedRadian` method you should override de method of the parent class.
+In order to use `OnSwipeRadianDetected` method you should override de method of the parent class.
 ```c#
-	public override void OnSwipeDetectedRadian (float angle)
+	public override void OnSwipeRadianDetected (float angle)
 	{
 		Debug.Log("Radian Angle : " + angle);
 	}	
@@ -87,12 +85,10 @@ In order to use `OnSwipeDetectedRadian` method you should override de method of 
 
 The radian angle mode gives us the angle of the swipe between the values of [-180º,180º]. Angles bellow the 0 degrees value will be negative.
 
-In order to use `OnSwipeDetectedDegree` method you should override de method of the parent class.
+In order to use `OnSwipeDegreeDetected` method you should override de method of the parent class.
 ```c#
-	public override void OnSwipeDetectedDegree (float angle)
+	public override void OnSwipeDegreeDetected (float angle)
 	{
 		Debug.Log("Degree Angle : " + angle);
 	}	
 ```
-
-#Using the prefabs
