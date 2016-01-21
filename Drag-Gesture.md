@@ -1,7 +1,6 @@
 #Index
 - [Introduction](#introduction)
 - [Drag](#drag)
-- [Parameters](#parameters)
 
 #Introduction
 The long press gesture will be detected when a single finger touches the screen for a minimum time without moving.
@@ -16,22 +15,18 @@ There are two previous steps to start using the swipe gesture detection system:
 using StyloGestures;
 ```
 
-+ You must inherit from `LongPressGesture` Don't worry if you need `MonoBehaviour`, `LongPressGesture` already inherits from it.
++ You must inherit from `DragGesture` Don't worry if you need `MonoBehaviour`, `DragGesture` already inherits from it.
 
 ```c#
-public class YourClassName : LongPressGesture{}
+public class YourClassName : DragGesture{}
 ```
 
 #Long Press
-In order to use `OnLongPressDetected` method you should override de method of the parent class. 
+In order to use `OnDragDetected` method you should override de method of the parent class. 
 
 ```c#
-		public override void OnLongPressDetected (Vector2 screenPosition)
+		public override void OnDragDetected (Vector2 screenPosition, Vector2 direction)
 		{
-			Debug.Log("Actual touch position: " + screenPosition);
+			Debug.Log("Actual touch position : " + screenPosition + " direction: " + direction);
 		}
 ```
-
-#Parameters
-You can handle 1 parameter:
-+ `minimumTime`: it defines the minimum time the finger may stay in the screen. 
