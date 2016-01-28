@@ -2,6 +2,8 @@
 - [Introduction](#introduction)
 - [Simple Tap](#simple-tap)
 - [Parameters](#parameters)
+- [Using listeners](#using-listeners)
+- [Unity events](#unity-events)
 
 #Introduction
 The tap gesture will be detected when a single finger touches the screen. It works with a time gap, which defines the maximum time the finger can stay in the screen. 
