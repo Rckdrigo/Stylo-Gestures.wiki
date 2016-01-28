@@ -70,9 +70,14 @@ using StyloGestures;
 # Unity events
 The easiest method of using the gestures detection is using the Unity Event system.
 
-+ First you need to add the component from the `AddComponent` menu. 
++ First you need to add the component from the `AddComponent/Stylo Gestures` menu. 
 
 ![](http://i.imgur.com/7Ussbc4.png)
 
 + Then select the component of `DoubleTapGestureEvent`.
+
 ![](http://i.imgur.com/a2yrKcP.png)
+
++ You add a new listener to the event with the `+` button on the bottom of the component. Here you must select a `GameObject` and choose a public method of all the different components it has. The method will be executed whenever the event is invoked.
+
+![](http://i.imgur.com/WGpNJXN.png)
