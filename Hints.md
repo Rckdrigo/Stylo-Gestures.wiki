@@ -11,6 +11,6 @@ Here are some mad skills you can use to improve your experience with Stylo Gestu
 ```
 *Remember doing this. If you don't call the base method, the gesture detection may not work.*
 + Use one gesture detection per script. Keep it simple. 
-+ Create the gesture events from the tab *Create > Stylo Gestures*
++ Create the gesture events from the menu *Create > Stylo Gestures*
 + The code is open. You are available to extend and to improve it. If you do it, please share it with me.
   
