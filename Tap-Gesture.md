@@ -80,7 +80,7 @@ The easiest method of using the gestures detection is using the Unity Event syst
 
 + You add a new listener to the event with the `+` button on the bottom of the component. Here you must select a `GameObject` and choose a public method of all the different components it has. The method will be executed whenever the event is invoked.
 
-![](http://i.imgur.com/WGpNJXN.png)
+![](http://i.imgur.com/PA49gml.png)
 
 + If you need the `TapGestureEvent` attributes, they are available as static.
 
