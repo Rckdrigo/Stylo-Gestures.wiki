@@ -2,6 +2,8 @@
 - [Introduction](#introduction)
 - [Double Tap](#double-tap)
 - [Parameters](#parameters)
+- [Using listeners](#using-listeners)
+- [Unity events](#unity-events)
 
 #Introduction
 The double tap gesture will be detected when a single finger touches the screen twice. It works with a time gap, which defines the maximum time the user have to tap twice the screen.
