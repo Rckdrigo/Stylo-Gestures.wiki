@@ -35,3 +35,44 @@ You can handle 1 parameter:
 + `timeGap`: it defines the maximum time you have to do 2 taps to consider it as a double tap.
 
 *The parameter appears in the unity editor, in the script you are implementing the gesture.*
+
+#Using listeners
+An other way of using the gesture is using an event listener.
++ First you must include the `StyloGestures` libraries.
+```c#
+using StyloGestures;
+```
+
++ Then you can create your method.
+```c#
+		void DoSomething()
+		{
+			Debug.Log("Doing something");
+		}
+```
+
++ After that you must subscribe to the event wherever you want to start listening, for example the `Start` method.
+```c#
+		void Start()
+		{
+			DoubleTapGesture.OnDoubleTapEvent += DoSomething;
+		}
+```
+
++ Finally, don't forget to unsubscribe the event.
+```c#
+        void OnDestroy()
+        {
+            DoubleTapGesture.OnDoubleTapEvent -= DoSomething;
+        }
+```
+
+# Unity events
+The easiest method of using the gestures detection is using the Unity Event system.
+
++ First you need to add the component from the `AddComponent` menu. 
+
+![](http://i.imgur.com/7Ussbc4.png)
+
++ Then select the component of `DoubleTapGestureEvent`.
+![](http://i.imgur.com/a2yrKcP.png)
