@@ -18,9 +18,11 @@ This unity plugin was developed to have an easy and transparent experience when 
 
 Also here are some [hints](https://github.com/Rckdrigo/Stylo-Gestures/wiki/hints).
 
-**Current version: 1.1.2B**
+**It works in the editor too.**
+
 
 *NOTE: Remember this is a WIP. I will appreciate your constructive feedback and collaboration.*
+`Current version: 1.1.2B`
 
 ```
 Developed by                                   
