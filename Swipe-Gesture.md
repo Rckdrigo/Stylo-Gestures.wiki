@@ -2,6 +2,8 @@
 - [Introduction](#introduction)
 - [Types of swipe](#swipe)
 - [Parameters](#parameters)
+- [Using listeners](#using-listeners)
+- [Unity events](#unity-events)
 
 #Introduction
 The swipe gesture will be detected when the first finger that touched the screen moves a minimum distance in a defined maximum time without separating from the touch screen. 
@@ -93,3 +95,60 @@ You can handle 2 different parameters:
 + `lengthPrecision` : the minimum length the finger must travel in the screen.
 
 *The parameters appear in the unity editor, in the script you are implementing the gesture.*
+
+#Using listeners
+An other way of using the gesture is using an event listener.
++ First you must include the `StyloGestures` libraries.
+```c#
+using StyloGestures;
+```
+
++ Then you can create your method.
+```c#
+		void DoSomething(SwipeDirection swipeDirection, Vector2 direction, 
+                                 float degreeAngle, float radianAngle, float radius)
+		{
+			Debug.Log("Doing something");
+		}
+```
+
++ After that you must subscribe to the event wherever you want to start listening, for example the `Start` method.
+```c#
+		void Start()
+		{
+			SwipeGesture.OnSwipeEvent += DoSomething;
+		}
+```
+
++ Finally, don't forget to unsubscribe the event.
+```c#
+        void OnDestroy()
+        {
+            SwipeGesture.OnSwipeEvent -= DoSomething;
+        }
+```
+
+# Unity events
+The easiest method of using the gestures detection is using the Unity Event system.
+
++ First you need to add the component from the `AddComponent/Stylo Gestures` menu. 
+
+![](http://i.imgur.com/7Ussbc4.png)
+
++ Then select the component of `SwipeGestureEvent`.
+
+![](http://i.imgur.com/yV1WTkh.png)
+
++ You add a new listener to the event with the `+` button on the bottom of the component. Here you must select a `GameObject` and choose a public method of all the different components it has. The method will be executed whenever the event is invoked.
+
+![](http://i.imgur.com/PA49gml.png)
+
++ If you need the `SwipeGestureEvent` attributes, they are available as static.
+
+```c#
+	public void TestMethod()
+	{
+		SwipeDirection swipeDirection = SwipeGestureEvent.actualSwipeDirection;
+		Debug.Log("Swipe Direction: " + swipeDirection);
+	}
+```
