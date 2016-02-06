@@ -23,7 +23,6 @@ Also here are some [hints](https://github.com/Rckdrigo/Stylo-Gestures/wiki/hints
 
 *NOTE: Remember this is a WIP. I will appreciate your constructive feedback and collaboration.*
 
-`Current version: 1.1.2B`
 
 ```
 Developed by                                   
